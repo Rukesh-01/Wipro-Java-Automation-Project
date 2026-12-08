@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer components {
+  .card { @apply rounded-xl bg-white p-5 shadow-sm ring-1 ring-slate-200; }
+  .btn { @apply rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-700 disabled:cursor-not-allowed disabled:bg-slate-300; }
+}
+body { @apply bg-slate-100 text-slate-800; }
